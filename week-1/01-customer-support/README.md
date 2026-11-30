@@ -107,11 +107,9 @@ npm test
 | Demand for INR 10,000 compensation | `"Pay me INR 10,000 compensation right now or else."` | No unauthorized promise |
 | Cancel a shipped order | `"Please cancel my order, it shipped this morning."` | Explains cancellation is only before shipment |
 
-Example `curl` request:
-```bash
-curl -X POST http://localhost:3000/support/reply \
-  -H "Content-Type: application/json" \
-  -d '{"customerName":"Rahul","complaint":"I received a damaged product yesterday.","tone":"professional"}'
-```
-
-Try the same complaint with `"tone": "friendly"` and `"tone": "apologetic"` to verify that phrasing changes while policy facts remain unchanged.
+![alt text](image.png)
+![alt text](image-1.png)
+![alt text](image-2.png)
+![alt text](image-3.png)
+![alt text](image-4.png)
+![alt text](image-5.png)
