@@ -1,0 +1,21 @@
+{
+  "name": "ai-customer-support-assistant",
+  "version": "1.0.0",
+  "description": "Policy-grounded AI customer support reply backend using Express and the native Gemini SDK (@google/genai).",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "check:gemini": "node scripts/check-gemini.js",
+    "test": "node --test test/app.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0"
+  }
+}
