@@ -1,0 +1,22 @@
+{
+  "name": "ai-interview-feedback-system",
+  "version": "1.0.0",
+  "description": "Technical interview answer evaluator built with Express, LangChain, and ChatGoogle.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "check:langchain": "node scripts/check-langchain.js",
+    "test": "node --test test/app.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@langchain/google": "^0.2.22",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "langchain": "^1.6.13"
+  }
+}
