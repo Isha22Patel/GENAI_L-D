@@ -108,7 +108,10 @@ npm test
 | Search failure | Temporarily set an invalid `TAVILY_API_KEY` | Discloses search failure (no invented evidence) or returns HTTP `502` |
 | Missing target role | Omit `targetRole` | HTTP `400` without invoking the agent |
 
-Example `curl` command (single line for Git Bash):
-```bash
-curl -sS -w "\n\nHTTP Status: %{http_code}\n" -X POST http://localhost:3000/career/analyze -H "Content-Type: application/json" -d '{"targetRole":"Backend Developer","currentSkills":["JavaScript","Node.js","Express","MongoDB"],"experienceLevel":"Fresher","location":"India"}'
-```
+![alt text](image.png)
+![alt text](image-1.png)
+![alt text](image-2.png)
+![alt text](image-3.png)
+![alt text](image-4.png)
+![alt text](image-5.png)
+![alt text](image-6.png)
