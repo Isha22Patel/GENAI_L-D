@@ -136,7 +136,10 @@ npm test
 | `"How can I reduce expenses?"` | Suggestions grounded in breakdown |
 | `"How much did I spend on rent?"` | No recorded category |
 
-Example `curl` command (single line for Git Bash):
-```bash
-curl -sS -w "\n\nHTTP Status: %{http_code}\n" -X POST http://localhost:3000/expenses/chat -H "Content-Type: application/json" -d '{"prompt":"Where am I spending the most money and how much budget is left?"}'
-```
+![alt text](image.png)
+![alt text](image-1.png)
+![alt text](image-2.png)
+![alt text](image-3.png)
+![alt text](image-4.png)
+![alt text](image-5.png)
+![alt text](image-6.png)
