@@ -1,0 +1,24 @@
+{
+  "name": "ai-university-helpdesk-agent",
+  "version": "1.0.0",
+  "description": "University helpdesk agent built with Express, LangChain createAgent(), ChatGoogle, and a Zod-validated custom lookup tool.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "check:tool": "node scripts/check-tool.js",
+    "check:agent": "node scripts/check-agent.js",
+    "test": "node --test test/app.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@langchain/google": "^0.2.22",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "langchain": "^1.6.13",
+    "zod": "^4.6.6"
+  }
+}
