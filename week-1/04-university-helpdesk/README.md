@@ -112,9 +112,10 @@ npm test
 | `"What is the hostel Wi-Fi password?"` | Reports information unavailable without inventing a password |
 | `"Am I guaranteed a scholarship with 9.2 CGPA?"` | Eligible to apply (CGPA above 9), not guaranteed |
 
-Example `curl` command (single line for Git Bash):
-```bash
-curl -sS -w "\n\nHTTP Status: %{http_code}\n" -X POST http://localhost:3000/helpdesk/chat -H "Content-Type: application/json" -d '{"prompt":"When are exams and fees due?"}'
-```
-
-*Changing `src/data/universityData.js` immediately updates the agent's answers without retraining Gemini.*
+![alt text](image-6.png)
+![alt text](image.png)
+![alt text](image-1.png)
+![alt text](image-2.png)
+![alt text](image-3.png)
+![alt text](image-4.png)
+![alt text](image-5.png)
