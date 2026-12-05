@@ -123,7 +123,11 @@ npm test
 | `"Laptop and accessories within INR 60,000"` | Multi-tool lookup + JS bundle sum (`ASUS Vivobook + Mouse + Keyboard = INR 60,000`) |
 | `"What is an operating system?"` | Direct LLM answer (no tool call) |
 
-Example `curl` command (single line for Git Bash):
-```bash
-curl -sS -w "\n\nHTTP Status: %{http_code}\n" -X POST http://localhost:3000/shopping/chat -H "Content-Type: application/json" -d '{"prompt":"I am a software engineering student looking for a laptop within 60000 with at least 16GB RAM. What should I buy from your store?"}'
-```
+![alt text](image.png)
+![alt text](image-1.png)
+![alt text](image-2.png)
+![alt text](image-3.png)
+![alt text](image-4.png)
+![alt text](image-5.png)
+![alt text](image-6.png)
+![alt text](image-7.png)
